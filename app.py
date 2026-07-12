@@ -2,7 +2,7 @@ import streamlit as st
 from google import genai
 
 # Configure Gemini client
-client = genai.Client(api_key=st.secrets["AQ....."])
+client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
 # Page settings
 st.set_page_config(page_title="AI Learning Buddy", page_icon="📚")
